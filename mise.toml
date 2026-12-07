@@ -79,6 +79,7 @@ zoxide = "latest"
 "npm:typescript-language-server" = "latest"
 "npm:yaml-language-server" = "latest"
 "github:lance0/ttl" = "latest"
+"npm:claude-multiprofile" = "latest"
 
 [dotfiles]
 # symlink-each lets ~/.config (etc.) coexist with unmanaged files while linking
