@@ -82,19 +82,21 @@ zoxide = "latest"
 "npm:claude-multiprofile" = "latest"
 
 [dotfiles]
-# symlink-each lets ~/.config (etc.) coexist with unmanaged files while linking
-# individual managed files into place.
-"~/.claude/skills" = { source = ".claude/skills", mode = "copy" }
-"~/.claude/CLAUDE.md" = { source = ".claude/CLAUDE.md", mode = "copy" }
-"~/.codex/AGENTS.md" = ".claude/CLAUDE.md"
-"~/.gemini/AGENTS.md" = ".claude/CLAUDE.md"
-"~/.agents/skills" = { source = ".claude/skills", mode = "symlink-each" }
-"~/.config" = { source = ".config", mode = "symlink-each" }
-"~/.ssh" = { source = ".ssh", mode = "symlink-each" }
-# Self-manage the global mise config: symlink it back to this file.
 "~/.config/mise/config.toml" = "mise.toml"
 "~/.config/mise/config.linux.toml" = "mise.linux.toml"
 "~/.config/mise/config.macos.toml" = "mise.macos.toml"
+
+"~/.config" = { source = ".config", mode = "symlink-each" }
+"~/.ssh" = { source = ".ssh", mode = "symlink-each" }
+
+"~/.agents/skills" = { source = ".agents/skills", mode = "copy" }
+"~/.claude/skills" = { source = ".agents/skills", mode = "copy" }
+
+"~/.agents/AGENTS.md" = { source = ".agents/AGENTS.md", mode = "copy" }
+"~/.codex/AGENTS.md" = { source = ".agents/AGENTS.md", mode = "copy" }
+"~/.gemini/AGENTS.md" = { source = ".agents/AGENTS.md", mode = "copy" }
+"~/.claude/CLAUDE.md" = { source = ".agents/AGENTS.md", mode = "copy" }
+
 
 # Homebrew packages.
 [bootstrap.packages]
