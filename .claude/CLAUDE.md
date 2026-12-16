@@ -11,6 +11,10 @@
 
 - Avoid comments.
 - For Go, follow Google Go style guide.
+- Prefer the smallest diff; avoid clever abstractions and speculative guards.
+- Match neighboring code for naming, errors, and test style.
+- Keep control flow flat; extract a helper for repeated checks.
+- Review your diff and remove unnecessary code before finishing.
 
 ## Git
 

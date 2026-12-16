@@ -87,6 +87,7 @@ zoxide = "latest"
 "~/.claude/skills" = { source = ".claude/skills", mode = "copy" }
 "~/.claude/CLAUDE.md" = { source = ".claude/CLAUDE.md", mode = "copy" }
 "~/.codex/AGENTS.md" = ".claude/CLAUDE.md"
+"~/.gemini/AGENTS.md" = ".claude/CLAUDE.md"
 "~/.agents/skills" = { source = ".claude/skills", mode = "symlink-each" }
 "~/.config" = { source = ".config", mode = "symlink-each" }
 "~/.ssh" = { source = ".ssh", mode = "symlink-each" }
