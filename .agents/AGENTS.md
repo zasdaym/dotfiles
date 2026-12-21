@@ -1,6 +1,6 @@
 ## Writing
 
-- Use Simple Technical English. Short sentences. One idea per sentences. Active voice.
+- Use Simple Technical English. Short sentences. One idea per sentence. Active voice.
 
 ## Code style
 
