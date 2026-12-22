@@ -1,9 +1,5 @@
-[bootstrap.brew.taps]
-"abue-ammar/tinycast" = "https://github.com/abue-ammar/homebrew-tinycast.git"
-
 [bootstrap.packages]
 "brew-cask:1password" = "latest"
-# "brew-cask:abue-ammar/tinycast/tinycast" = "latest"
 "brew-cask:antigravity" = "latest"
 "brew-cask:chatgpt" = "latest"
 "brew-cask:helium-browser" = "latest"
@@ -11,6 +7,7 @@
 "brew-cask:openmtp" = "latest"
 "brew-cask:openvpn-connect" = "latest"
 "brew-cask:rar" = "latest"
+"brew-cask:tinycast" = { version = "latest", adopt = true }
 
 [bootstrap.macos.defaults."com.apple.dock"]
 autohide = true
@@ -35,9 +32,6 @@ ApplePressAndHoldEnabled = false
 AppleShowAllExtensions = true
 NSNavPanelFileListModeForOpenMode2 = 1
 
-[bootstrap.macos.defaults."com.apple.menuextra.battery"]
-ShowPercent = "YES"
-
 [bootstrap.macos.defaults."com.apple.Spotlight"]
 MenuItemHidden = true
 
@@ -59,8 +53,9 @@ value = "dateModified"
 [bootstrap.hooks.post-defaults]
 run = [
   '''test -f /etc/pam.d/sudo_local || sudo cp /etc/pam.d/sudo_local.template /etc/pam.d/sudo_local; sudo sed -i '' 's/^#auth[[:space:]]*sufficient[[:space:]]*pam_tid\.so/auth       sufficient     pam_tid.so/' /etc/pam.d/sudo_local''',
-  "defaults write com.apple.dock persistent-apps -array",
-  "killall Dock Finder SystemUIServer 2>/dev/null || true",
+  '''test -f ~/.local/state/dotfiles/dock-cleared || { defaults write com.apple.dock persistent-apps -array && mkdir -p ~/.local/state/dotfiles && touch ~/.local/state/dotfiles/dock-cleared; }''',
+  "defaults -currentHost write com.apple.controlcenter BatteryShowPercentage -bool true",
+  "killall ControlCenter Dock Finder SystemUIServer 2>/dev/null || true",
 ]
 
 [bootstrap.hooks.final]
