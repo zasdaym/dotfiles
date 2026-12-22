@@ -26,10 +26,6 @@ if status is-interactive
         starship init fish | source
     end
 
-    if type -q zoxide
-        zoxide init fish | source
-    end
-
     abbr --add gcs "git commit -S -s -m"
     abbr --add ggpush "git push origin (git branch --show-current)"
     abbr --add ggpull "git pull origin (git branch --show-current)"
