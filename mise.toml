@@ -82,20 +82,20 @@ zoxide = "latest"
 "npm:claude-multiprofile" = "latest"
 
 [dotfiles]
-"~/.config/mise/config.toml" = "mise.toml"
-"~/.config/mise/config.linux.toml" = "mise.linux.toml"
-"~/.config/mise/config.macos.toml" = "mise.macos.toml"
+"~/.config/mise/config.toml" = "~/.dotfiles/mise.toml"
+"~/.config/mise/config.linux.toml" = "~/.dotfiles/mise.linux.toml"
+"~/.config/mise/config.macos.toml" = "~/.dotfiles/mise.macos.toml"
 
-"~/.config" = { source = ".config", mode = "symlink-each" }
-"~/.ssh" = { source = ".ssh", mode = "symlink-each" }
+"~/.config" = { source = "~/.dotfiles/.config", mode = "symlink-each" }
+"~/.ssh" = { source = "~/.dotfiles/.ssh", mode = "symlink-each" }
 
-"~/.agents/skills" = { source = ".agents/skills", mode = "copy" }
-"~/.claude/skills" = { source = ".agents/skills", mode = "copy" }
+"~/.agents/skills" = { source = "~/.dotfiles/.agents/skills", mode = "copy" }
+"~/.claude/skills" = { source = "~/.dotfiles/.agents/skills", mode = "copy" }
 
-"~/.agents/AGENTS.md" = { source = ".agents/AGENTS.md", mode = "copy" }
-"~/.codex/AGENTS.md" = { source = ".agents/AGENTS.md", mode = "copy" }
-"~/.gemini/AGENTS.md" = { source = ".agents/AGENTS.md", mode = "copy" }
-"~/.claude/CLAUDE.md" = { source = ".agents/AGENTS.md", mode = "copy" }
+"~/.agents/AGENTS.md" = { source = "~/.dotfiles/.agents/AGENTS.md", mode = "copy" }
+"~/.codex/AGENTS.md" = { source = "~/.dotfiles/.agents/AGENTS.md", mode = "copy" }
+"~/.gemini/AGENTS.md" = { source = "~/.dotfiles/.agents/AGENTS.md", mode = "copy" }
+"~/.claude/CLAUDE.md" = { source = "~/.dotfiles/.agents/AGENTS.md", mode = "copy" }
 
 
 # Homebrew packages.
