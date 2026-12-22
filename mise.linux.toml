@@ -1,2 +1,5 @@
 [dotfiles]
 "~/.bashrc/mise-path" = { line = 'export PATH="$HOME/.local/share/mise/shims:$HOME/.local/bin:$PATH"', position = "prepend" }
+
+[bootstrap.packages]
+"apt:libatomic1" = "latest"
