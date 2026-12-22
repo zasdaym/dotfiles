@@ -42,14 +42,12 @@ yq = "latest"
 "aqua:grafana/gcx" = "latest"
 "forgejo:gitea/tea" = { version = "latest", api_url = "https://gitea.com/api/v1" }
 "github:badranX/vim4helix" = "latest"
-"github:DeepanshuMishraa/leaf" = "latest"
 "github:jsdelivr/globalping-cli" = "latest"
 "github:lance0/ttl" = "latest"
 
 "npm:bash-language-server" = "latest"
 "npm:typescript-language-server" = "latest"
 "npm:yaml-language-server" = "latest"
-"npm:claude-multiprofile" = "latest"
 
 [dotfiles]
 "~/.config/mise/config.toml" = "~/.dotfiles/mise.toml"
