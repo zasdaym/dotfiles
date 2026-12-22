@@ -66,8 +66,3 @@ yq = "latest"
 "~/.codex/AGENTS.md" = { source = "~/.dotfiles/.agents/AGENTS.md", mode = "copy" }
 "~/.gemini/AGENTS.md" = { source = "~/.dotfiles/.agents/AGENTS.md", mode = "copy" }
 "~/.claude/CLAUDE.md" = { source = "~/.dotfiles/.agents/AGENTS.md", mode = "copy" }
-
-
-# Homebrew packages.
-[bootstrap.packages]
-"brew:fish" = "latest"

@@ -1,4 +1,5 @@
 [bootstrap.packages]
+"brew:fish" = "latest"
 "brew-cask:1password" = "latest"
 "brew-cask:antigravity" = "latest"
 "brew-cask:chatgpt" = "latest"
