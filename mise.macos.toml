@@ -8,6 +8,7 @@
 "brew-cask:openmtp" = "latest"
 "brew-cask:openvpn-connect" = "latest"
 "brew-cask:rar" = "latest"
+"brew-cask:t3-code" = { version = "latest", adopt = true }
 "brew-cask:tinycast" = { version = "latest", adopt = true }
 
 [bootstrap.macos.defaults."com.apple.dock"]
