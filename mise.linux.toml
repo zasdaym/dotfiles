@@ -10,5 +10,5 @@
 [bootstrap.hooks.post-packages]
 run = [
   "command -v docker >/dev/null || curl -fsSL https://get.docker.com | sh",
-  'sudo usermod -aG docker "$(id -un)"',
+  'id -nG "$(id -un)" | grep -qw docker || sudo usermod -aG docker "$(id -un)"',
 ]

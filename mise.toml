@@ -50,6 +50,10 @@ zoxide = "latest"
 "npm:typescript-language-server" = "latest"
 "npm:yaml-language-server" = "latest"
 
+[tasks.sync]
+description = "Pull dotfiles and bootstrap"
+run = "mise bootstrap --from https://github.com/zasdaym/dotfiles.git --from-dir ~/.dotfiles --update --yes"
+
 [dotfiles]
 "~/.config/mise/miserc.toml" = "~/.dotfiles/.miserc.toml"
 "~/.config/mise/config.toml" = "~/.dotfiles/mise.toml"
