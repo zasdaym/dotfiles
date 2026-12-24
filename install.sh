@@ -30,19 +30,15 @@ install_mise() {
 
 main() {
   local dotfiles_dir="${HOME}/.dotfiles"
-  local mise_env
   local mise_bin="${HOME}/.local/bin/mise"
   local os
 
   os="$(uname -s)"
   case "${os}" in
   Darwin)
-    mise_env="macos"
     require_command_line_tools
     ;;
-  Linux)
-    mise_env="linux"
-    ;;
+  Linux) ;;
   *)
     printf 'This installer does not support %s.\n' "${os}" >&2
     return 1
@@ -63,19 +59,10 @@ main() {
     return 1
   fi
 
-  if [[ -e "${dotfiles_dir}" || -L "${dotfiles_dir}" ]]; then
-    if [[ ! -d "${dotfiles_dir}" ]] ||
-      [[ ! -d "${dotfiles_dir}/.git" ]] ||
-      [[ ! -f "${dotfiles_dir}/mise.toml" ]]; then
-      printf '%s exists but is not a valid dotfiles checkout.\n' "${dotfiles_dir}" >&2
-      return 1
-    fi
-  else
-    git clone https://github.com/zasdaym/dotfiles.git "${dotfiles_dir}"
-  fi
-
-  cd "${dotfiles_dir}"
-  "${mise_bin}" -E "${mise_env}" bootstrap --yes
+  MISE_AUTO_ENV=true "${mise_bin}" bootstrap \
+    --from https://github.com/zasdaym/dotfiles.git \
+    --from-dir "${dotfiles_dir}" \
+    --yes
 }
 
 main
