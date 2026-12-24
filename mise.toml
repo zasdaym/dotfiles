@@ -59,7 +59,7 @@ zoxide = "latest"
 "~/.ssh" = { source = "~/.dotfiles/.ssh", mode = "symlink-each" }
 
 "~/.agents/skills" = { source = "~/.dotfiles/.agents/skills", mode = "copy" }
-"~/.claude/skills" = { source = "~/.dotfiles/.agents/skills", mode = "copy" }
+"~/.claude/skills" = { source = "~/.dotfiles/.agents/skills", mode = "symlink-each" }
 
 "~/.agents/AGENTS.md" = { source = "~/.dotfiles/.agents/AGENTS.md", mode = "copy" }
 "~/.codex/AGENTS.md" = { source = "~/.dotfiles/.agents/AGENTS.md", mode = "copy" }
