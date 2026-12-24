@@ -1,6 +1,6 @@
 ## Writing
 
-- Use Simple Technical English. Short sentences. One idea per sentence. Active voice.
+- Prefer short sentences and active voice. Remove AI tells after writing.
 
 ## Code style
 
