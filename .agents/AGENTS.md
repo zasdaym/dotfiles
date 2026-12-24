@@ -4,7 +4,7 @@
 
 ## Code style
 
-- Avoid comments.
+- Avoid comments, except Go doc comments on exported names.
 - For Go, follow the Google Go style guide.
 
 ## Git
